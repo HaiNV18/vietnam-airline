@@ -1,0 +1,1091 @@
+/* ==========================================================================
+   Vietnam Airlines Travel - Page-Specific Styles
+   ========================================================================== */
+
+/* 1. Homepage Hero & Search Box */
+.hero-section {
+  background: linear-gradient(180deg, #E6F2F8 0%, #F8FAFC 65%, #FFFFFF 100%);
+  padding: 48px 0 56px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-content {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 30px;
+}
+
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.hero-title {
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.hero-desc {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+
+.search-widget {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 24px;
+}
+
+.trip-type-tabs {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.radio-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.radio-pill input[type="radio"] {
+  accent-color: var(--primary);
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.radio-pill:has(input:checked) {
+  color: var(--primary);
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: 1.2fr auto 1.2fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+
+.swap-btn {
+  height: 44px;
+  width: 44px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background-color: var(--bg-surface);
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.swap-btn:hover {
+  background-color: var(--primary-light);
+  border-color: var(--primary);
+  transform: rotate(180deg);
+}
+
+.search-submit-btn {
+  height: 44px;
+  padding: 0 26px;
+}
+
+/* 2. Featured Tours Grid (8 Tours - 600x400 thumbnails) */
+.tours-grid-home {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.tour-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.tour-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+.tour-thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2; /* 600x400 ratio */
+  overflow: hidden;
+  background-color: var(--primary-light);
+}
+
+.tour-thumb-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.tour-card:hover .tour-thumb-wrap img {
+  transform: scale(1.04);
+}
+
+.tour-duration-badge {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  background-color: rgba(255, 255, 255, 0.94);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
+}
+
+.tour-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tour-agency {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.tour-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.4;
+  margin-bottom: 12px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tour-card-footer {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tour-price-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  display: block;
+}
+
+.tour-price-value {
+  font-size: 16px;
+}
+
+/* 3. Partner Airlines Strip */
+.airlines-section {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border);
+}
+
+.airlines-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.airline-logo-card {
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.airline-logo-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+}
+
+.airline-logo-box {
+  height: 76px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.airline-logo-box img {
+  max-height: 68px;
+  max-width: 190px;
+  object-fit: contain;
+}
+
+.airline-logo-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.airline-logo-card p {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* 4. Page Banner & 2-Column Filter Layout (flights.html & tours.html) */
+.page-banner {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--border);
+  padding: 26px 0;
+}
+
+.page-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.page-banner h1 {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.page-banner p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.listing-layout {
+  display: grid;
+  grid-template-columns: 285px 1fr;
+  gap: 24px;
+  padding: 28px 0 56px;
+  align-items: start;
+}
+
+/* Filter Sidebar */
+.filter-sidebar {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  position: sticky;
+  top: 90px;
+  box-shadow: var(--shadow-sm);
+}
+
+.filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-header h2 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.filter-reset-btn {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.filter-reset-btn:hover {
+  text-decoration: underline;
+}
+
+.filter-group {
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.filter-group:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.filter-group-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.filter-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.filter-check input {
+  accent-color: var(--primary);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.filter-check img.mini-logo {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.mobile-filter-toggle {
+  display: none;
+  margin-bottom: 14px;
+}
+
+/* Results Toolbar */
+.results-toolbar {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.results-count {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.results-count span {
+  color: var(--primary);
+}
+
+.active-filters-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* Flight Result Card */
+.results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.flight-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: 190px 1fr 190px;
+  gap: 20px;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.flight-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.flight-airline-col {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flight-airline-logo {
+  width: 48px;
+  height: 48px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+  background-color: #FFFFFF;
+  flex-shrink: 0;
+}
+
+.flight-airline-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.flight-code {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.flight-route-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.flight-times-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.flight-point {
+  min-width: 72px;
+}
+
+.flight-time {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.flight-airport {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.flight-duration-line {
+  flex: 1;
+  text-align: center;
+}
+
+.flight-duration-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.flight-line-bar {
+  position: relative;
+  height: 2px;
+  background-color: var(--border-strong);
+  margin: 6px 0;
+}
+
+.flight-line-bar::before,
+.flight-line-bar::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--primary);
+}
+
+.flight-line-bar::before { left: 0; }
+.flight-line-bar::after { right: 0; }
+
+.flight-stop-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.flight-meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.flight-price-col {
+  text-align: right;
+  border-left: 1px solid var(--border);
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.flight-price-amount {
+  font-size: 20px;
+}
+
+/* Tour Listing Card (Horizontal on tours.html) */
+.tour-list-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  grid-template-columns: 270px 1fr 195px;
+  transition: all 0.2s ease;
+}
+
+.tour-list-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.tour-list-card.highlighted {
+  border: 2px solid var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.tour-list-thumb {
+  width: 100%;
+  height: 100%;
+  min-height: 190px;
+  aspect-ratio: 3 / 2;
+  background-color: var(--primary-light);
+}
+
+.tour-list-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.tour-list-body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tour-list-body h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.tour-info-rows {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.tour-airline-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.tour-airline-inline img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.tour-list-price-col {
+  padding: 18px 20px;
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 10px;
+  text-align: right;
+  background-color: var(--bg-surface);
+}
+
+/* 5. Detail Pages (flight-detail.html & tour-detail.html) */
+.detail-container {
+  padding: 28px 0 60px;
+}
+
+.detail-summary-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+}
+
+.detail-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+.detail-specs-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.spec-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+
+.spec-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.spec-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Fare Class Comparison Cards (Economy vs Business) */
+.fare-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.fare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.fare-card {
+  background-color: #FFFFFF;
+  border: 2px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+
+.fare-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.fare-card.fare-business {
+  border-color: #B6D7E8;
+  background: linear-gradient(180deg, #F5FAFD 0%, #FFFFFF 28%);
+}
+
+.fare-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 18px;
+}
+
+.fare-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.fare-en {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.fare-price-box {
+  text-align: right;
+}
+
+.fare-price {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.fare-per-pax {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.fare-benefits {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.fare-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.fare-benefits li .icon-yes {
+  color: var(--success);
+  font-weight: 800;
+}
+
+.fare-benefits li .icon-no {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.fare-benefits li.muted {
+  color: var(--text-muted);
+}
+
+.added-banner {
+  margin-top: 22px;
+  padding: 16px 20px;
+  background-color: var(--success-bg);
+  border: 1px solid #86EFAC;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Tour Detail Page */
+.tour-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 24px;
+  align-items: start;
+}
+
+.tour-hero-img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  margin-bottom: 20px;
+}
+
+.tour-hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itinerary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.itinerary-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background-color: #FFFFFF;
+  overflow: hidden;
+}
+
+.itinerary-trigger {
+  width: 100%;
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  font-weight: 700;
+  color: var(--text-primary);
+  background-color: var(--bg-surface);
+}
+
+.itinerary-trigger .day-pill {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.itinerary-body {
+  padding: 16px 18px;
+  border-top: 1px solid var(--border);
+  display: none;
+}
+
+.itinerary-item.open .itinerary-body {
+  display: block;
+}
+
+.itinerary-body ul {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.booking-sidebar-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 90px;
+}
+
+/* 6. Cart Page */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 24px;
+  padding: 28px 0 60px;
+  align-items: start;
+}
+
+.cart-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cart-item-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 6px 0 4px;
+}
+
+.cart-item-meta {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.cart-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cart-summary-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 90px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: var(--text-secondary);
+}
+
+.summary-total {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+  margin-top: 12px;
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .search-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .swap-btn {
+    display: none;
+  }
+
+  .search-submit-btn {
+    grid-column: span 2;
+  }
+
+  .tours-grid-home {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .flight-card {
+    grid-template-columns: 1fr;
+  }
+
+  .flight-price-col {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-left: 0;
+    padding-top: 14px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+  }
+
+  .tour-list-card {
+    grid-template-columns: 220px 1fr;
+  }
+
+  .tour-list-price-col {
+    grid-column: span 2;
+    border-left: none;
+    border-top: 1px solid var(--border);
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .detail-specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tour-detail-grid,
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .search-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-submit-btn {
+    grid-column: span 1;
+  }
+
+  .tours-grid-home,
+  .airlines-grid,
+  .fare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .listing-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-filter-toggle {
+    display: inline-flex;
+  }
+
+  .filter-sidebar {
+    position: static;
+    display: none;
+  }
+
+  .filter-sidebar.open {
+    display: block;
+  }
+
+  .tour-list-card {
+    grid-template-columns: 1fr;
+  }
+
+  .tour-list-price-col {
+    grid-column: span 1;
+  }
+
+  .cart-item-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}

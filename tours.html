@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tour Du Lịch - Vietnam Airlines</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/tours.js"></script>
+</head>
+<body class="bg-surface">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container page-banner-inner">
+        <div>
+          <div class="breadcrumb" style="margin-bottom:8px;">
+            <a href="index.html">Trang chủ</a>
+            <span>›</span>
+            <span class="current">Tour du lịch</span>
+          </div>
+          <h1>Khám Phá Tour Du Lịch Trọn Gói</h1>
+          <p>Lọc theo mức giá, hãng hàng không đồng hành và khung giờ cất cánh phù hợp nhất</p>
+        </div>
+        <a href="index.html" class="btn btn-outline btn-sm">← Về Trang chủ</a>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="listing-layout">
+        <!-- Left Sidebar Filters -->
+        <div>
+          <button type="button" class="btn btn-outline mobile-filter-toggle" id="mobile-tour-filter-btn">
+            ☰ Bộ lọc tour du lịch
+          </button>
+
+          <aside class="filter-sidebar" id="tour-filter-sidebar">
+            <div class="filter-header">
+              <h2>Bộ lọc Tour</h2>
+              <button type="button" class="filter-reset-btn" id="reset-tour-filters">Xóa tất cả</button>
+            </div>
+
+            <!-- Sort Price -->
+            <div class="filter-group">
+              <div class="filter-group-title">Sắp xếp giá tour</div>
+              <select id="tour-filter-sort" class="form-control">
+                <option value="default">Mặc định</option>
+                <option value="price-asc">Giá vé / tour tăng dần</option>
+                <option value="price-desc">Giá vé / tour giảm dần</option>
+              </select>
+            </div>
+
+            <!-- Airlines -->
+            <div class="filter-group">
+              <div class="filter-group-title">Các hãng hàng không</div>
+              <div class="filter-options" id="tour-filter-airlines"></div>
+            </div>
+
+            <!-- Departure Time -->
+            <div class="filter-group">
+              <div class="filter-group-title">Thời gian cất cánh (giờ)</div>
+              <div class="filter-options">
+                <label class="filter-check">
+                  <input type="checkbox" name="tourTimeSlot" value="00-06" />
+                  <span>Đêm - Sáng sớm (00:00 - 06:00)</span>
+                </label>
+                <label class="filter-check">
+                  <input type="checkbox" name="tourTimeSlot" value="06-12" />
+                  <span>Buổi sáng (06:00 - 12:00)</span>
+                </label>
+                <label class="filter-check">
+                  <input type="checkbox" name="tourTimeSlot" value="12-18" />
+                  <span>Buổi chiều (12:00 - 18:00)</span>
+                </label>
+                <label class="filter-check">
+                  <input type="checkbox" name="tourTimeSlot" value="18-24" />
+                  <span>Buổi tối (18:00 - 24:00)</span>
+                </label>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Right Column Tour List -->
+        <section aria-label="Danh sách tour du lịch">
+          <div class="results-toolbar">
+            <div class="results-count" id="tours-count">Đang tải danh sách tour...</div>
+            <div class="active-filters-chips" id="active-tour-chips"></div>
+          </div>
+
+          <div class="results-list" id="tours-results-list"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vietnam Airlines - Đặt vé máy bay &amp; Tour du lịch</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/common.js"></script>
+  <script defer src="js/home.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Hero & Search Box -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">
+            <span>✈</span>
+            <span>Vietnam Airlines • Bay an toàn, trải nghiệm đẳng cấp</span>
+          </div>
+          <h1 class="hero-title">Khám phá hành trình mơ ước cùng Vietnam Airlines</h1>
+          <p class="hero-desc">Tìm kiếm chuyến bay giá tốt từ các hãng hàng không hàng đầu và chọn ngay tour du lịch trọn gói hấp dẫn.</p>
+        </div>
+
+        <form class="search-widget" id="home-flight-search-form">
+          <div class="trip-type-tabs">
+            <label class="radio-pill">
+              <input type="radio" name="tripType" value="round-trip" checked />
+              <span>Vé khứ hồi</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="tripType" value="one-way" />
+              <span>Vé một chiều</span>
+            </label>
+          </div>
+
+          <div class="search-grid">
+            <div>
+              <label for="search-from" class="form-label">Điểm xuất phát</label>
+              <select id="search-from" name="from" class="form-control"></select>
+            </div>
+
+            <button type="button" id="swap-airports-btn" class="swap-btn" title="Đảo điểm đi và điểm đến" aria-label="Đảo điểm đi và điểm đến">⇄</button>
+
+            <div>
+              <label for="search-to" class="form-label">Điểm đến</label>
+              <select id="search-to" name="to" class="form-control"></select>
+            </div>
+
+            <div>
+              <label for="search-depart-date" class="form-label">Ngày đi</label>
+              <input type="date" id="search-depart-date" name="departDate" class="form-control" required />
+            </div>
+
+            <div id="return-date-group">
+              <label for="search-return-date" class="form-label">Ngày về</label>
+              <input type="date" id="search-return-date" name="returnDate" class="form-control" />
+            </div>
+
+            <button type="submit" class="btn btn-primary search-submit-btn">Tìm Kiếm</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8 Featured Tours -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">8 Tour Du Lịch Nổi Bật</h2>
+            <p class="section-subtitle">Hành trình trọn gói kết hợp vé máy bay và lưu trú chuẩn 4-5 sao</p>
+          </div>
+          <a href="tours.html" class="section-link">Xem tất cả tour →</a>
+        </div>
+
+        <div class="tours-grid-home" id="featured-tours-grid"></div>
+      </div>
+    </section>
+
+    <!-- Partner Airlines -->
+    <section class="section airlines-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Các Hãng Hàng Không Đối Tác</h2>
+            <p class="section-subtitle">Nhấn vào logo hãng bay để xem ngay danh sách chuyến bay tương ứng</p>
+          </div>
+          <a href="flights.html" class="section-link">Xem tất cả chuyến bay →</a>
+        </div>
+
+        <div class="airlines-grid" id="partner-airlines-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>
